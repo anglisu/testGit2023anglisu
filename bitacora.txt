@@ -9,3 +9,26 @@
 01      clone
 03      add + commit
 04      push
+10	add + commit
+11	checkout develop
+12	checkout -b feature/Ticket221
+16	add + commit
+17	checkout feature/Ticket221
+18	stash apply
+19	add + commit
+20	checkout develop
+21	branch feature/Ticket222
+22	checkout feature/Ticket220
+24	add + commit
+25	checkout develop
+26	merge --no-ff feature/Ticket220	No hay conflictos
+27 	merge --no-ff feature/Ticket221	Hay conflictos se revuelven
+	add + commit
+29	add + commit
+30	tag Step29
+31	push origin develop		Esto nos lo sube sin tags, tendríamos
+					que poner --tags
+32	checkout feature/Ticket222
+33	checkout develop bitácora.txt
+
+

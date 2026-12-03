@@ -24,4 +24,11 @@
 26	merge --no-ff feature/Ticket220	No hay conflictos
 27 	merge --no-ff feature/Ticket221	Hay conflictos se revuelven
 	add + commit
+29	add + commit
+30	tag Step29
+31	push origin develop		Esto nos lo sube sin tags, tendríamos
+					que poner --tags
+32	checkout feature/Ticket222
+33	checkout develop bitácora.txt
+
 

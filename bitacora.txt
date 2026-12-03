@@ -9,3 +9,6 @@
 01      clone
 03      add + commit
 04      push
+06      add + commit
+07      branch develop
+08      checkout -b feature/Ticket220

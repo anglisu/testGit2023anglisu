@@ -30,5 +30,10 @@
 					que poner --tags
 32	checkout feature/Ticket222
 33	checkout develop bitácora.txt
-
+35	add + commit
+36	checkout develop
+37	merge --no-ff feature/Ticket222		Da conflictos se resuelven
+	add + commit
+38 	checkout main
+39	merge --no-ff develop			No da conflictos
 
